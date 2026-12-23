@@ -1,0 +1,76 @@
+#root {
+  min-height: 100vh;
+}
+
+.sawari-teal {
+  color: #0d9488;
+}
+
+.btn-teal {
+  background-color: #0d9488;
+  border-color: #0d9488;
+  color: #ffffff;
+}
+
+.btn-teal:hover,
+.btn-teal:focus {
+  background-color: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.btn-outline-teal {
+  color: #0d9488;
+  border-color: #0d9488;
+}
+
+.btn-outline-teal:hover {
+  background-color: #f0fdfa;
+  color: #0f766e;
+}
+
+.stop-pill-pickup {
+  background-color: #0d9488;
+  color: #ffffff;
+}
+
+.stop-pill-drop {
+  background-color: #f59e0b;
+  color: #ffffff;
+}
+
+.stop-pill-default {
+  background-color: #e9ecef;
+  color: #343a40;
+}
+.sawari-universal-wrap {
+  max-width: 1120px;
+}
+
+.sawari-universal-card {
+  width: 100%;
+  overflow: hidden;
+}
+
+.sawari-hero-frame {
+  width: 100%;
+  max-height: 280px;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+
+.sawari-hero-img {
+  display: block;
+  width: 100%;
+  height: 280px;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .sawari-hero-frame,
+  .sawari-hero-img {
+    height: 210px;
+    max-height: 210px;
+  }
+}
