@@ -34,7 +34,7 @@ export default function RideSearchForm({
               value={query.fromCityId}
               onChange={(e) => onChange({ ...query, fromCityId: e.target.value })}
             >
-              <option value="default">City or place</option>
+              <option value="">City or place</option>
               {cities.map((c) => (
                 <option key={c.id} value={c.id}>{c.name}</option>
               ))}
@@ -61,7 +61,7 @@ export default function RideSearchForm({
               value={query.toCityId}
               onChange={(e) => onChange({ ...query, toCityId: e.target.value })}
             >
-              <option value="City or place">City or place</option>
+              <option value="">City or place</option>
               {cities.map((c) => (
                 <option key={c.id} value={c.id}>{c.name}</option>
               ))}
