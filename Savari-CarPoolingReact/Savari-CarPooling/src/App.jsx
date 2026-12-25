@@ -8,7 +8,7 @@ import PublishRidePage from './pages/PublishRidePage';
 import SearchRidesPage from './pages/SearchRidesPage';
 import RideDetailPage from './pages/RideDetailPage';
 import TripsPage from './pages/TripsPage';
-
+import HomePage from './pages/HomePage';
 export default function App() {
   return (
     <AuthProvider>
@@ -16,10 +16,10 @@ export default function App() {
         <div className="min-vh-100 bg-light">
           <Navbar />
           <Routes>
-            <Route path="/" element={<Navigate to="/rides" replace />} />
+           <Route path="/" element={<HomePage />} />
+           <Route path="/rides" element={<SearchRidesPage />} />
             <Route path="/login" element={<AuthPage />} />
-            <Route path="/rides" element={<SearchRidesPage />} />
-            <Route
+           <Route path="/rides" element={<SearchRidesPage />} 
               path="/rides/:id"
               element={
                 <ProtectedRoute>

@@ -9,7 +9,7 @@ export default function Navbar() {
   return (
     <nav className="navbar navbar-expand-md bg-white border-bottom sticky-top">
       <div className="container" style={{ maxWidth: '1040px' }}>
-        <Link to="/rides" className="navbar-brand d-flex align-items-center gap-2 fw-bold sawari-teal">
+        <Link to="/" className="navbar-brand d-flex align-items-center gap-2 fw-bold sawari-teal">
           <CarFront size={24} />
           <span>Sawari</span>
         </Link>
