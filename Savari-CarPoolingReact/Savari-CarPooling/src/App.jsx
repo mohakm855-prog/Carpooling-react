@@ -9,6 +9,7 @@ import SearchRidesPage from './pages/SearchRidesPage';
 import RideDetailPage from './pages/RideDetailPage';
 import TripsPage from './pages/TripsPage';
 import HomePage from './pages/HomePage';
+import Footer from './components/Footer'
 export default function App() {
   return (
     <AuthProvider>
@@ -52,6 +53,7 @@ export default function App() {
               }
             />
           </Routes>
+          <Footer />
         </div>
       </BrowserRouter>
     </AuthProvider>

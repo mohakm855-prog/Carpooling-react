@@ -24,8 +24,8 @@ export default function SearchRidesPage() {
   }, []);
 
   useEffect(() => {
-    const fromCityId = searchParams.get('from') || '1';
-    const toCityId = searchParams.get('to') || '8';
+    const fromCityId = searchParams.get('from') || '';
+    const toCityId = searchParams.get('to') || '';
     const date = searchParams.get('date') || '';
     const seats = Number(searchParams.get('seats') || 1);
 
